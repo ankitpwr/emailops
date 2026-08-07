@@ -18,6 +18,15 @@ An ticket intake system that receives a customer email (`title`, `body`, `email_
 | **Database**               | Postgres via Prisma. Single source of truth for ticket state.                                                                                                                     |
 | **Admin dashboard**        | Frontend that lists tickets with category/priority/status and lets ops mark tickets resolved.                                                                                     |
 
+## Categories chosen and why
+
+- **LOCKER_MALFUNCTION** — covers hardware failures (door, lock, keypad, biometric), since these are urgent, physical, on-site issues distinct from anything software-related.
+- **BILLING** — payment/subscription/charge issues, since these route to a different team (finance/ops) than technical support.
+- **SECURITY_CONCERN** — unauthorized access or suspicious activity.
+- **APP_BUG** — software/app bugs, error and issues.
+- **GENERAL_INQUIRY** — general queries
+- **COMPLAINT** — covers service/experience dissatisfaction
+
 ## What I'd improve
 
 **Notification service is not implemented in this submission.** The architecture diagram shows where it fits, but no notification queue, worker, or delivery logic currently exists.

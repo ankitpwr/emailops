@@ -26,7 +26,6 @@ model Ticket {
 
 enum Category {
   LOCKER_MALFUNCTION
-  ACCESS_REQUEST
   BILLING
   SECURITY_CONCERN
   APP_BUG

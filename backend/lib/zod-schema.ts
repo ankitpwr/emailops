@@ -18,7 +18,6 @@ export const classifierResponseSchema = z.object({
   Category: z
     .enum([
       "LOCKER_MALFUNCTION",
-      "ACCESS_REQUEST",
       "BILLING",
       "SECURITY_CONCERN",
       "APP_BUG",
