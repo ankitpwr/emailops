@@ -6,8 +6,6 @@ An ticket intake system that receives a customer email (`title`, `body`, `email_
 
 ![System architecture](./assets/architecture.png)
 
-**Flow:** a new email hits the API layer, which stores it immediately (so intake never blocks on the AI call) and drops its ID onto a queue. A background classification service picks the job up, calls an LLM to assign a category + priority, and writes the result back to the database using that ID. If the result is `urgent`, it's pushed to a notification queue for the on-call team. An admin dashboard reads directly from the database.
-
 ### What each part does
 
 | Component                  | Responsibility                                                                                                                                                                    |
