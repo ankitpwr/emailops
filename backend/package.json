@@ -9,6 +9,10 @@
     "@types/pg": "^8.20.4",
     "prisma": "^7.9.1"
   },
+  "scripts": {
+    "dev": "bun --watch index.ts",
+    "start": "bun index.ts"
+  },
   "peerDependencies": {
     "typescript": "^5"
   },
